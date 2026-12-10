@@ -1,0 +1,1 @@
+"""NIGHT WATCH FastAPI backend package."""
